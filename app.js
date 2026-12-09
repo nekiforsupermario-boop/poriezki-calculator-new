@@ -45,7 +45,7 @@ const PRICE = {
     narrow: { '>30': { full: 4328, partial: 6667, open: 3460 }, '19-30': { full: 7397, partial: 11528, open: 5920 }, '12-18.9': { full: 10221, partial: 15948, open: 8250 }, '5-11.9': { full: 15131, partial: 22577, open: 11960 } }
   },
   rewind: { full: 4010, partial: 6165, open: 3460, narrowThin: { full: 4083, partial: 6372, open: 3460 }, minTons: 3 },
-  grinding: { rollMinTons: 3, sheetMinTons: 3, roll: [{ max: .6, full: 8901, partial: 11790, open: 8254 }, { max: .8, full: 7469, partial: 10071, open: 6822 }, { max: 1, full: 6545, partial: 8962, open: 5898 }, { max: 1.5, full: 5944, partial: 8242, open: 5297 }, { max: 3, full: 5482, partial: 7687, open: 4835 }, { max: 5, full: 4928, partial: 7022, open: 4281 }], sheet: 10900, rewind: { full: 3760, partial: 5772, open: 3183 } },
+  grinding: { rollMinTons: 3, sheetMinTons: 3, roll: [{ max: .6, full: 6000, partial: 7900, open: 5600 }, { max: .8, full: 5100, partial: 6800, open: 4600 }, { max: 1, full: 4400, partial: 6100, open: 4000 }, { max: 1.5, full: 4000, partial: 5600, open: 3600 }, { max: 3, full: 3700, partial: 5200, open: 3300 }, { max: 5, full: 3400, partial: 4800, open: 2900 }], sheet: 10900, rewind: { full: 3760, partial: 5772, open: 3183 } },
   film: { pePerMeter: 60, lpePerMeter: 80 }, density: 7.8
 };
 const COIL_WIDTHS = [1000, 1219, 1250, 1500];
